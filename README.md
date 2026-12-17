@@ -1,4 +1,4 @@
-<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/43d0f93e-a905-4f1a-b2d7-9ae742fb7283" /># Ex08 CAMU Schedule using Bootstrap
+# Ex08 CAMU Schedule using Bootstrap
 ## Date: 10/12/2026
 
 ## AIM:
