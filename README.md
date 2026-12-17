@@ -43,15 +43,17 @@ Publish the website in the LocalHost.
 </head>
 <body class="bg-light d-flex flex-column min-vh-100">
 
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="#">CAMU Schedule</a>
-            <span class="navbar-text text-white-50 d-none d-sm-inline">
-                Weekly Academic Timetable (Mon – Sat)
-            </span>
-        </div>
-    </nav>
+    <!-- Navigation Bar / Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">CAMU Schedule</a>
+                <span class="navbar-text text-white-50 d-none d-sm-inline">
+                    Weekly Academic Timetable (Mon – Sat) &middot; &copy; 2026 M VIJAY VARSHAN
+                </span>
+            </div>
+        </nav>
+    </header>
 
     <!-- Main Content -->
     <main class="container my-4 flex-grow-1">
@@ -138,7 +140,8 @@ Publish the website in the LocalHost.
     <!-- Footer -->
     <footer class="bg-dark text-white text-center py-3 mt-auto">
         <div class="container">
-            <p class="mb-0">Designed &amp; Developed by <strong>M VIJAY VARSHAN</strong> | CAMU Schedule</p>
+            <p class="mb-1">Designed &amp; Developed by <strong>M VIJAY VARSHAN</strong> | CAMU Schedule</p>
+            <p class="mb-0 small text-white-50">&copy; 2026 M VIJAY VARSHAN. All rights reserved.</p>
         </div>
     </footer>
 
@@ -149,8 +152,7 @@ Publish the website in the LocalHost.
 ```
 
 ## OUTPUT:
-<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/e6d9750d-a3a2-4ec3-87ec-7d4b7968598a" />
-
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/c81d3ca6-0722-4706-b616-a85b86b6d2fe" />
 
 
 
